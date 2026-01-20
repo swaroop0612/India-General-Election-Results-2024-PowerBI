@@ -6,125 +6,125 @@ This project presents an end-to-end Power BI analysis of the 2024 Indian General
 
 🎯 Objectives
 
-Analyze Lok Sabha seat distribution across major alliances (NDA, I.N.D.I.A, Others)
+-> Analyze Lok Sabha seat distribution across major alliances (NDA, I.N.D.I.A, Others)
 
-Understand state-wise and constituency-wise election outcomes
+-> Understand state-wise and constituency-wise election outcomes
 
-Identify regional political dominance and voting patterns
+-> Identify regional political dominance and voting patterns
 
-Provide a detailed, drill-friendly tabular view of election results
+-> Provide a detailed, drill-friendly tabular view of election results
 
-Deliver a clean, user-friendly analytical experience
+-> Deliver a clean, user-friendly analytical experience
 
 📊 Dashboards Included
 1️⃣ Landing Page
 
-Central navigation hub for all dashboards
+-> Central navigation hub for all dashboards
 
-Quick access buttons for each analysis section
+-> Quick access buttons for each analysis section
 
-Clean UI with intuitive icons and layout
+-> Clean UI with intuitive icons and layout
 
 2️⃣ Overview Analysis
 
-Total Lok Sabha Seats (543)
+-> Total Lok Sabha Seats (543)
 
-Seats and percentage share for:
+-> Seats and percentage share for:
 
-NDA Alliance
+-> NDA Alliance
 
-I.N.D.I.A Alliance
+-> I.N.D.I.A Alliance
 
-Independent & Other parties
+-> Independent & Other parties
 
-Party-wise seat contribution within alliances
+-> Party-wise seat contribution within alliances
 
-Visual storytelling using KPI cards and icons
+-> Visual storytelling using KPI cards and icons
 
 3️⃣ State Demographic Analysis
 
-State-wise filled map showing:
+-> State-wise filled map showing:
 
-Total seats
+-> Total seats
 
-Majority alliance per state
+-> Majority alliance per state
 
-Constituency-level bubble map:
+-> Constituency-level bubble map:
 
-Each bubble represents one constituency
+-> Each bubble represents one constituency
 
-Color-coded by alliance
+-> Color-coded by alliance
 
-Identification of the state with maximum seats won by NDA or I.N.D.I.A
+-> Identification of the state with maximum seats won by NDA or I.N.D.I.A
 
 4️⃣ Political Landscape by State
 
-Dynamic state selection
+-> Dynamic state selection
 
-KPI cards showing:
+-> KPI cards showing:
 
-NDA seats
+-> NDA seats
 
-I.N.D.I.A seats
+-> I.N.D.I.A seats
 
-Other seats
+-> Other seats
 
-Party-wise results table
+-> Party-wise results table
 
-Donut chart displaying party-wise seat share
+-> Donut chart displaying party-wise seat share
 
 5️⃣ Constituency Analysis
 
-Deep dive into individual constituencies
+-> Deep dive into individual constituencies
 
-Key metrics:
+-> Key metrics:
 
-Total Votes
+-> Total Votes
 
-EVM Votes
+-> EVM Votes
 
-Postal Votes
+-> Postal Votes
 
-Total Candidates
+-> Total Candidates
 
-Candidate-level comparison:
+-> Candidate-level comparison:
 
-Winner
+-> Winner
 
-Runner-up
+-> Runner-up
 
-Second runner-up
+-> Second runner-up
 
-Vote share and margin analysis
+-> Vote share and margin analysis
 
 6️⃣ Details Grid
 
-Comprehensive constituency-level table
+-> Comprehensive constituency-level table
 
-Fields include:
+-> Fields include:
 
-Constituency Name
+-> Constituency Name
 
-Winning Candidate
+-> Winning Candidate
 
-Runner-up Candidate
+-> Runner-up Candidate
 
-Party & Alliance
+-> Party & Alliance
 
-EVM Votes, Postal Votes, Total Votes
+-> EVM Votes, Postal Votes, Total Votes
 
-Winning Margin
+-> Winning Margin
 
-Conditional formatting for better comparison
+-> Conditional formatting for better comparison
 
-Export-ready structured data
+-> Export-ready structured data
 
 🗂️ Datasets Used
 
-States Master – State names and IDs
+-> States Master – State names and IDs
 
-Constituency-wise Results – Election outcomes for all 543 Lok Sabha seats
+-> Constituency-wise Results – Election outcomes for all 543 Lok Sabha seats
 
-Party-wise Results – Party and alliance mappings
+-> Party-wise Results – Party and alliance mappings
 
-State-wise Results – Aggregated state-level insights
+-> State-wise Results – Aggregated state-level insights
